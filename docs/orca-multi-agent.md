@@ -113,7 +113,7 @@ orca orchestration worker-list --run <run_id> --json
 
 ## 6. 省 token
 
-- `.claude/settings.json`：`autoCompactWindow: 150000`（15 萬 token 就壓縮）。壓縮後 SessionStart hook（`.claude/hooks/compact-status.mjs`）會印出 Orca Run 與進行中的 worker，精確 ID 以 hook 輸出為準，不靠摘要。
+- `.claude/settings.json`：`autoCompactWindow: 250000`（25 萬 token 就壓縮；2026-12-23 owner 決定，原為 15 萬）。壓縮後 SessionStart hook（`.claude/hooks/compact-status.mjs`）會印出 Orca Run 與進行中的 worker，精確 ID 以 hook 輸出為準，不靠摘要。
 - `.claude/settings.local.json`：關掉 claude.ai 技能同步、連接器、Artifact（本專案用不到）。
 - `CLAUDE.md` 上限 11,000 字，`docs/handoff.md` 上限 8,000 字。細節放權威文件，只留入口。
 - 協調者省 token 的習慣：
